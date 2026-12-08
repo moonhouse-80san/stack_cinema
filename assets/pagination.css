@@ -1,0 +1,36 @@
+nav.sc-pagination,
+#content nav.sc-pagination {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 4px;
+	margin: 28px 0 8px;
+	color: inherit;
+}
+
+.sc-pagination > * {
+	display: inline-flex;
+	min-width: 32px;
+	min-height: 36px;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	color: inherit;
+}
+
+.sc-pagination .sc-page-number {
+	border-radius: 999px;
+	padding: 0 7px;
+	font-variant-numeric: tabular-nums;
+}
+
+.sc-pagination .sc-page-direction { padding: 0 7px; }
+.sc-pagination [aria-disabled="true"] { opacity: .55; }
+.sc-pagination [aria-current="page"] {
+	background: #e7f6cd;
+	color: #29371a;
+	font-weight: 600;
+}
+.sc-pagination a:hover { text-decoration: underline; }
+.sc-pagination a:focus-visible { outline: 2px solid currentColor; outline-offset: 1px; }

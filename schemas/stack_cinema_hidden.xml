@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<table name="stack_cinema_hidden">
+	<column name="video_id" type="varbinary" size="11" primary_key="primary_key" notnull="notnull" />
+</table>

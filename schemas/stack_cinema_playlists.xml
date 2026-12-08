@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<table name="stack_cinema_playlists">
+	<column name="channel_id" type="varbinary" size="24" notnull="notnull" primary_key="primary_key" />
+	<column name="playlist_id" type="varbinary" size="64" notnull="notnull" primary_key="primary_key" />
+	<column name="title" type="varchar" size="255" notnull="notnull" charset="utf8mb4" />
+	<column name="thumbnail" type="varchar" size="512" notnull="notnull" />
+	<column name="item_count" type="number" notnull="notnull" default="0" />
+	<column name="seen_at" type="bignumber" notnull="notnull" />
+</table>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module version="0.2">
+	<title xml:lang="ko">Stack Cinema 영상 갤러리</title>
+	<description xml:lang="ko">여러 YouTube 채널의 공개 영상을 한 갤러리에서 감상합니다.</description>
+	<version>0.7.1</version>
+	<date>2026-12-05</date>
+	<category>service</category>
+	<author link="https://www.sotheb.co.kr"><name>SOTHEB</name></author>
+</module>

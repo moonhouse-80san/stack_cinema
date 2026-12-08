@@ -1,0 +1,4 @@
+@php $cinema_registrant_label = \Rhymix\Modules\Stack_cinema\Models\Access::registrant($cinema_registrant_type, $cinema_registrant_id); @endphp
+@if ($cinema_registrant_label !== '')
+<button type="button" class="sc-registrant-badge" @if ($cinema_is_admin)data-sc-registrant-url="{{ getUrl(...array_merge($cinema_route, ['tab', '', 'registrant', 'member:' . \Rhymix\Modules\Stack_cinema\Models\Access::owner($cinema_registrant_type, $cinema_registrant_id)])) }}"@endif data-sc-registrant="{{ $cinema_registrant_label }}" title="{{ $cinema_registrant_label }}" aria-label="{{ $cinema_registrant_label }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg></button>
+@endif

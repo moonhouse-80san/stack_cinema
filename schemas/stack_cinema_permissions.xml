@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<table name="stack_cinema_permissions">
+	<column name="feature" type="varbinary" size="32" primary_key="primary_key" notnull="notnull" />
+	<column name="group_srl" type="number" size="11" primary_key="primary_key" notnull="notnull" />
+</table>

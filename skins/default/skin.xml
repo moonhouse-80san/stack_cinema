@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<skin version="0.2">
+	<title xml:lang="ko">Stack Cinema 기본 갤러리</title>
+	<description xml:lang="ko">PC와 모바일에서 사용하는 반응형 영상 갤러리입니다.</description>
+	<version>0.1.2</version>
+	<date>2026-11-16</date>
+	<author><name>SOTHEB</name></author>
+</skin>

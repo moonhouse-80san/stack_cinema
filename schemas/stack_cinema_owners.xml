@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<table name="stack_cinema_owners">
+	<column name="entity_type" type="varbinary" size="12" primary_key="primary_key" notnull="notnull" />
+	<column name="entity_id" type="varbinary" size="32" primary_key="primary_key" notnull="notnull" />
+	<column name="member_srl" type="number" size="11" notnull="notnull" index="idx_member" />
+</table>

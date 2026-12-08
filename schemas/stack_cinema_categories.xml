@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<table name="stack_cinema_categories">
+	<column name="category_id" type="varbinary" size="32" primary_key="primary_key" notnull="notnull" />
+	<column name="title" type="varchar" size="80" notnull="notnull" />
+	<column name="position" type="number" size="11" notnull="notnull" />
+</table>

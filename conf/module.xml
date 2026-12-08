@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module>
+	<actions>
+		<action name="dispStack_cinemaAdminConfig" class="Controllers\Admin" permission="root" standalone="true" admin-index="true" menu-name="stack_cinema" />
+		<action name="procStack_cinemaAdminSave" class="Controllers\Admin" permission="root" standalone="true" method="POST" />
+		<action name="procStack_cinemaMemberSave" class="Controllers\Member" permission="member" standalone="true" method="POST" />
+		<action name="dispStack_cinemaManage" class="Controllers\Manage" permission="member" standalone="true" />
+		<action name="dispStack_cinemaGallery" class="Controllers\Gallery" index="true" permission="guest" standalone="true" />
+		<action name="procStack_cinemaRefresh" class="Controllers\Gallery" permission="guest" standalone="true" method="POST" />
+	</actions>
+	<eventHandlers>
+		<eventHandler after="menu.getModuleListInSitemap" class="Controllers\EventHandlers" method="addMenuType" />
+	</eventHandlers>
+	<menus><menu name="stack_cinema" type="all"><title xml:lang="ko">Stack Cinema</title></menu></menus>
+</module>

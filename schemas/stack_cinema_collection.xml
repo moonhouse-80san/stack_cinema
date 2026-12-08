@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<table name="stack_cinema_collection">
+	<column name="channel_id" type="varbinary" size="24" notnull="notnull" primary_key="primary_key" />
+	<column name="configured" type="number" size="1" notnull="notnull" default="0" />
+	<column name="target" type="varchar" size="12" notnull="notnull" default="uploads" />
+	<column name="registration" type="varchar" size="12" notnull="notnull" default="auto" />
+	<column name="shorts" type="varchar" size="12" notnull="notnull" default="include" />
+	<column name="playlist_ids" type="text"  />
+	<column name="ready" type="number" size="1" notnull="notnull" default="0" />
+	<column name="active_registration" type="varchar" size="12" notnull="notnull" default="auto" />
+	<column name="active_shorts" type="varchar" size="12" notnull="notnull" default="include" />
+	<column name="scan_id" type="varbinary" size="32"  />
+	<column name="scan_position" type="number" notnull="notnull" default="0" />
+	<column name="page_token" type="varchar" size="512"  />
+	<column name="discovery_token" type="varchar" size="512"  />
+</table>

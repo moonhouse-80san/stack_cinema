@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<table name="stack_cinema_playlist_category">
+	<column name="channel_id" type="varbinary" size="24" primary_key="primary_key" notnull="notnull" />
+	<column name="playlist_id" type="varbinary" size="64" primary_key="primary_key" notnull="notnull" />
+	<column name="category_id" type="varbinary" size="32" notnull="notnull" />
+	<column name="priority" type="number" size="11" notnull="notnull" />
+</table>
